@@ -27,7 +27,7 @@
 
 🌿 데일리스크럼
 ---
-- [2025.12.09(화)]()
+- [2025.12.09(화)](https://github.com/boostcampwm2025/ios05-boostcamp/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%E2%80%90-2025.12.09(%ED%99%94))
 
 👽 팀 회고
 ---
