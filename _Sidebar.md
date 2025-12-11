@@ -1,7 +1,7 @@
 👀 소개
 ---
+- [📄 헌법](https://github.com/boostcampwm2025/ios05-boostcamp/wiki/%ED%97%8C%EB%B2%95)
 - [📙 프로젝트 소개](https://github.com/boostcampwm2025/ios05-boostcamp/wiki)
-
 
 📚 Rules
 ---
