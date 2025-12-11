@@ -11,7 +11,7 @@
 
 🌿 데모 준비
 ---
-- [1주차 데모]()
+- [1주차 - 아이디어 기획서](https://github.com/boostcampwm2025/ios05-boostcamp/wiki/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 - [2주차 데모]()
 - [3주차 데모]()
 - [4주차 데모]()
