@@ -9,9 +9,13 @@
 - [🙏의사결정 과정](https://github.com/boostcampwm2025/ios05-boostcamp/wiki/%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95-%EA%B3%BC%EC%A0%95)
 - [🖋️ 컨벤션]()
 
+🛝 작업 공간
+---
+- [🎨 Figzam](https://www.figma.com/board/mk5Ltzg8nUkoRtpk419whX/%EA%B7%B8%EB%A3%B9-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-iOS05---%ED%85%9C%ED%94%8C%EB%A6%BF?node-id=8273-5742&t=ELlQ5lwVT6he64Pq-0)
+
 🌿 데모 준비
 ---
-- [1주차 - 아이디어 기획서](https://github.com/boostcampwm2025/ios05-boostcamp/wiki/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%EA%B8%B0%ED%9A%8D%EC%84%9C)
+- [1주차 - 아이디어 기획서](https://tarry-scarecrow-a88.notion.site/1-2c6fc7a866b18043be5ac6864ce4dd65?source=copy_link)
 - [2주차 데모]()
 - [3주차 데모]()
 - [4주차 데모]()
