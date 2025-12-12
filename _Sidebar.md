@@ -11,7 +11,7 @@
 
 🛝 작업 공간
 ---
-- [🎨 Figzam](https://www.figma.com/board/mk5Ltzg8nUkoRtpk419whX/%EA%B7%B8%EB%A3%B9-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-iOS05---%ED%85%9C%ED%94%8C%EB%A6%BF?node-id=8273-5742&t=ELlQ5lwVT6he64Pq-0)
+- [🎨 Figjam](https://www.figma.com/board/mk5Ltzg8nUkoRtpk419whX/%EA%B7%B8%EB%A3%B9-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-iOS05---%ED%85%9C%ED%94%8C%EB%A6%BF?node-id=8273-5742&t=ELlQ5lwVT6he64Pq-0)
 
 🌿 데모 준비
 ---
