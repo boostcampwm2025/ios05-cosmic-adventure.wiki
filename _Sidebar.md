@@ -42,7 +42,7 @@
 
 👽 팀 회고
 ---
-- [1주차 회고]()
+- [1주차 회고](https://tarry-scarecrow-a88.notion.site/1-2c7fc7a866b180dd9d58e0fd8a78d1ea?source=copy_link)
 - [2주차 회고]()
 - [3주차 회고]()
 - [4주차 회고]()
