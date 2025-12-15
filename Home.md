@@ -57,7 +57,7 @@
       <a href="https://github.com/oyobbeb">
          <img width="150" height="150" src="https://github.com/user-attachments/assets/8dad1441-461c-471e-bf61-969fa1d43825" />
       </a>
-      <br/>조율자
+      <br/>음악러버
     </td>
   </tr>
 </table>
