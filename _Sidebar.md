@@ -55,7 +55,7 @@
 
 윤돌공간
 ---
-- [[윤돌] 얼굴 인식 프로토타입 구현에 필요한 결정사항 정리](https://github.com/boostcampwm2025/ios05-cosmic-adventure/wiki/%5B%EC%96%BC%EA%B5%B4-%EC%9D%B8%EC%8B%9D%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-SpriteKit-%EB%AC%BC%EC%B2%B4-%EC%BB%A8%ED%8A%B8%EB%A1%A4%5D-%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85-%EA%B5%AC%ED%98%84-%EA%B3%BC%EC%A0%95%EC%97%90%EC%84%9C-%EA%B2%B0%EC%A0%95%ED%95%B4%EC%95%BC%ED%95%98%EB%8A%94-%EC%82%AC%ED%95%AD-%EC%A0%95%EB%A6%AC)
+- [[윤돌] 얼굴 인식 게임 구현 시 필요한 결정사항 정리](https://github.com/boostcampwm2025/ios05-cosmic-adventure/wiki/%EC%96%BC%EA%B5%B4-%EC%9D%B8%EC%8B%9D-%EA%B2%8C%EC%9E%84-%EA%B5%AC%ED%98%84-%EC%8B%9C-%ED%95%84%EC%9A%94%ED%95%9C-%EA%B2%B0%EC%A0%95-%EC%82%AC%ED%95%AD-%EC%A0%95%EB%A6%AC)
 
 케이드공간
 ---
