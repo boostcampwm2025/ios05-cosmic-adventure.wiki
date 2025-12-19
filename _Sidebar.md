@@ -4,12 +4,12 @@
 ---
 - [⛳️ 그라운드 룰](https://github.com/boostcampwm2025/ios05-boostcamp/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [🙏 의사결정 기준](https://github.com/boostcampwm2025/ios05-boostcamp/wiki/%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95-%EA%B3%BC%EC%A0%95)
-- [🖋️ 컨벤션](https://tarry-scarecrow-a88.notion.site/2cafc7a866b1806e8854c18085bb41ee?source=copy_link)
+- <a href="https://tarry-scarecrow-a88.notion.site/2cafc7a866b1806e8854c18085bb41ee?source=copy_link" target="_blank">🖋️ 컨벤션</a>
 
 🛝 작업 공간
 ---
-- 📋 [팀 공식 노션](https://tarry-scarecrow-a88.notion.site/Cosmic-Adventure-2c6fc7a866b180a0819cd15030b4f753)
-- 🎨 [피그잼](https://www.figma.com/board/mk5Ltzg8nUkoRtpk419whX/iOS05---%EC%BD%94%EC%8A%A4%EB%AF%B9-%EC%96%B4%EB%93%9C%EB%B2%A4%EC%B2%98?node-id=0-1&p=f&t=cKm6FRGirzyya5jp-0)
+- <a href="https://tarry-scarecrow-a88.notion.site/Cosmic-Adventure-2c6fc7a866b180a0819cd15030b4f753" target="_blank">📋 팀 공식 노션</a>
+- <a href="https://www.figma.com/board/mk5Ltzg8nUkoRtpk419whX/iOS05---%EC%BD%94%EC%8A%A4%EB%AF%B9-%EC%96%B4%EB%93%9C%EB%B2%A4%EC%B2%98?node-id=0-1&p=f&t=cKm6FRGirzyya5jp-0" target="_blank">🎨 피그잼</a>
 
 🌿 데모 발표 자료 링크
 ---
