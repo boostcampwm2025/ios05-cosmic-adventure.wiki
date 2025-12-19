@@ -1,16 +1,9 @@
-- 팀명: 클라탓하지말라 iOS 공화국
 - 프로젝트명: Cosmic Adventure
-- 참여자: 윤돌(강윤서), 케이드(이성국), 클로이(전소영), 제리(정영빈)
+
+## 팀 노션 링크
+https://tarry-scarecrow-a88.notion.site/Cosmic-Adventure-2c6fc7a866b180a0819cd15030b4f753
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/a9777c99-bc46-43ae-b80f-60018510a7de" />
-
-
-## 팀훈
-
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/a00bd74b-f360-4881-a58f-248db923d177" />
-
-<br/>
-<br/>
 
 ## 팀원 소개
 <table>
@@ -61,9 +54,3 @@
     </td>
   </tr>
 </table>
-
-<br/>
-
-## **주간 일정 시간표**
-
-<img width="750" alt="image" src="https://github.com/user-attachments/assets/2b5c2f4c-6305-4f94-861a-7670f1ec3fa4" />
