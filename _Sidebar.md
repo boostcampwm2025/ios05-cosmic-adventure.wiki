@@ -16,7 +16,7 @@
 🌿 데모 발표 링크
 ---
 - [1주차 - 아이디어 기획서](https://tarry-scarecrow-a88.notion.site/1-2c6fc7a866b18043be5ac6864ce4dd65?source=copy_link)
-- [2주차 데모]()
+- [2주차 - PoC 핵심 기술 검증](https://tarry-scarecrow-a88.notion.site/1218_2-_-2cdfc7a866b180aa9d1ef16d23a40885?source=copy_link)
 - [3주차 데모]()
 - [4주차 데모]()
 - [5주차 데모]()
