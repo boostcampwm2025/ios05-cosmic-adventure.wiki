@@ -47,25 +47,11 @@
 👽 팀 회고
 ---
 - [1주차 회고](https://tarry-scarecrow-a88.notion.site/1-2c7fc7a866b180dd9d58e0fd8a78d1ea?source=copy_link)
-- [2주차 회고]()
-- [3주차 회고]()
-- [4주차 회고]()
-- [5주차 회고]()
-- [6주차 회고]()
 
-윤돌공간
+🛸 위키 문서
 ---
+
 - [[윤돌] 얼굴 인식 게임 구현 시 필요한 결정사항 정리](https://github.com/boostcampwm2025/ios05-cosmic-adventure/wiki/%EC%96%BC%EA%B5%B4-%EC%9D%B8%EC%8B%9D-%EA%B2%8C%EC%9E%84-%EA%B5%AC%ED%98%84-%EC%8B%9C-%ED%95%84%EC%9A%94%ED%95%9C-%EA%B2%B0%EC%A0%95-%EC%82%AC%ED%95%AD-%EC%A0%95%EB%A6%AC)
 
-케이드공간
 ---
-
-클로이공간
----
-
-
-제리공간
----
-- [이런걸 학습했어요]()
-- [이런 트러블슈팅이 있었어요]()
 
