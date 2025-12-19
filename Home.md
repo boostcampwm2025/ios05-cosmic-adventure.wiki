@@ -6,12 +6,6 @@
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/a9777c99-bc46-43ae-b80f-60018510a7de" />
 
-## 팀 문서 링크
-
-- 📋 [노션](https://tarry-scarecrow-a88.notion.site/Cosmic-Adventure-2c6fc7a866b180a0819cd15030b4f753)
-- 🎨 [피그마](https://www.figma.com/board/mk5Ltzg8nUkoRtpk419whX/iOS05---%EC%BD%94%EC%8A%A4%EB%AF%B9-%EC%96%B4%EB%93%9C%EB%B2%A4%EC%B2%98?node-id=0-1&p=f&t=cKm6FRGirzyya5jp-0)
-
-
 ## 팀원 소개
 <table>
   <tr>
