@@ -8,7 +8,8 @@
 
 🛝 작업 공간
 ---
-- [🎨 Figjam](https://www.figma.com/board/mk5Ltzg8nUkoRtpk419whX/%EA%B7%B8%EB%A3%B9-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-iOS05---%ED%85%9C%ED%94%8C%EB%A6%BF?node-id=8273-5742&t=ELlQ5lwVT6he64Pq-0)
+- 📋 [팀 공식 노션](https://tarry-scarecrow-a88.notion.site/Cosmic-Adventure-2c6fc7a866b180a0819cd15030b4f753)
+- 🎨 [피그잼](https://www.figma.com/board/mk5Ltzg8nUkoRtpk419whX/iOS05---%EC%BD%94%EC%8A%A4%EB%AF%B9-%EC%96%B4%EB%93%9C%EB%B2%A4%EC%B2%98?node-id=0-1&p=f&t=cKm6FRGirzyya5jp-0)
 
 🌿 데모 발표 자료 링크
 ---
