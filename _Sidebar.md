@@ -3,8 +3,8 @@
 📚 Rules
 ---
 - [⛳️ 그라운드 룰](https://github.com/boostcampwm2025/ios05-boostcamp/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-- [🙏의사결정 과정](https://github.com/boostcampwm2025/ios05-boostcamp/wiki/%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95-%EA%B3%BC%EC%A0%95)
-- [🖋️ 컨벤션]()
+- [🙏 의사결정 기준](https://github.com/boostcampwm2025/ios05-boostcamp/wiki/%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95-%EA%B3%BC%EC%A0%95)
+- [🖋️ 컨벤션](https://tarry-scarecrow-a88.notion.site/2cafc7a866b1806e8854c18085bb41ee?source=copy_link)
 
 🛝 작업 공간
 ---
