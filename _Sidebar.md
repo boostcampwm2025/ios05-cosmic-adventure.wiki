@@ -13,7 +13,7 @@
 ---
 - [🎨 Figjam](https://www.figma.com/board/mk5Ltzg8nUkoRtpk419whX/%EA%B7%B8%EB%A3%B9-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-iOS05---%ED%85%9C%ED%94%8C%EB%A6%BF?node-id=8273-5742&t=ELlQ5lwVT6he64Pq-0)
 
-🌿 데모 준비
+🌿 데모 발표 링크
 ---
 - [1주차 - 아이디어 기획서](https://tarry-scarecrow-a88.notion.site/1-2c6fc7a866b18043be5ac6864ce4dd65?source=copy_link)
 - [2주차 데모]()
