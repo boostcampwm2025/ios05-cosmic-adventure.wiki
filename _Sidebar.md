@@ -32,12 +32,12 @@
 
 🎥 Video
 - [[VideoKit - 의사결정 과정] 비디오 스트리밍 구현 방식 - MJPEG vs WebRTC vs Native H.264 VideoToolbox](https://www.notion.so/MJPEG-vs-WebRTC-vs-Native-H-264-VideoToolbox-2effc7a866b180cba4e4ca202d2aa18b)
-- [[VideoKit] VideoKit 모듈화](https://www.notion.so/VideoKit-2effc7a866b180668127fe7bf51edad6)
 
-🛸 위키 문서
+🛸 개발 문서
 ---
 
-- [[윤돌] 얼굴 인식 게임 구현 시 필요한 결정사항 정리](https://github.com/boostcampwm2025/ios05-cosmic-adventure/wiki/%EC%96%BC%EA%B5%B4-%EC%9D%B8%EC%8B%9D-%EA%B2%8C%EC%9E%84-%EA%B5%AC%ED%98%84-%EC%8B%9C-%ED%95%84%EC%9A%94%ED%95%9C-%EA%B2%B0%EC%A0%95-%EC%82%AC%ED%95%AD-%EC%A0%95%EB%A6%AC)
+- [[VideoKit] VideoKit 모듈화](https://www.notion.so/VideoKit-2effc7a866b180668127fe7bf51edad6)
+
 
 ---
 
