@@ -21,6 +21,11 @@
 - [6주차 데모]()
 - [최종 발표]()
 
+📄 문제 해결 기록  
+---
+
+- [[SpriteKit] 플랫폼 충돌 분리 및 하강 시에만 착지](https://tarry-scarecrow-a88.notion.site/One-Way-Platform-2fbfc7a866b1803f9af3e16d36aed966?source=copy_link)
+
 🛸 위키 문서
 ---
 
