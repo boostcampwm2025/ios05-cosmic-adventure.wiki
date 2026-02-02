@@ -15,10 +15,10 @@
 ---
 - [1주차 - 아이디어 기획서](https://tarry-scarecrow-a88.notion.site/1-2c6fc7a866b18043be5ac6864ce4dd65?source=copy_link)
 - [2주차 - PoC 핵심 기술 검증](https://tarry-scarecrow-a88.notion.site/1218_2-_-2cdfc7a866b180aa9d1ef16d23a40885?source=copy_link)
-- [3주차 데모]()
-- [4주차 데모]()
-- [5주차 데모]()
-- [6주차 데모]()
+- [3주차 데모](https://tarry-scarecrow-a88.notion.site/260109-3-_-2e2fc7a866b180cdac5dd9b26349b536?source=copy_link)
+- [4주차 데모](https://tarry-scarecrow-a88.notion.site/260116-4-2e9fc7a866b18037960cea759e7cafd3?source=copy_link)
+- [5주차 데모](https://tarry-scarecrow-a88.notion.site/260123-5-2f0fc7a866b180a39363d4211d172ded?source=copy_link)
+- [6주차 데모](https://drive.google.com/file/d/1DXFWAfB39MoMp6tOnAR2EltHZoheD4u0/view?usp=sharing)
 - [최종 발표]()
 
 📄 문제 해결 기록  
