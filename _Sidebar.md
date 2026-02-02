@@ -33,7 +33,7 @@
 🎥 **Video**
 - [[VideoKit - 의사결정 과정] 비디오 스트리밍 구현 방식 - MJPEG vs WebRTC vs Native H.264 VideoToolbox](https://www.notion.so/MJPEG-vs-WebRTC-vs-Native-H-264-VideoToolbox-2effc7a866b180cba4e4ca202d2aa18b)
 
-🛸 **개발 문서**
+💻 **개발 문서**
 ---
 
 - [[VideoKit] VideoKit 모듈화](https://www.notion.so/VideoKit-2effc7a866b180668127fe7bf51edad6)
