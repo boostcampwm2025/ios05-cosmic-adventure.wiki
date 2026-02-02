@@ -21,7 +21,7 @@
 - [6주차 데모](https://drive.google.com/file/d/1DXFWAfB39MoMp6tOnAR2EltHZoheD4u0/view?usp=sharing)
 - [최종 발표]()
 
-📄 **문제 해결 기록 ** 
+📄 **문제 해결 기록**
 ---
 📡 **Network**
 - [[NetworkKit] 프로토콜 추상화를 통한 P2P·WebSocket 데이터 송수신 구조 통합](https://www.notion.so/P2P-WebSocket-2cefc7a866b180ada7b4dc82fc475210)
